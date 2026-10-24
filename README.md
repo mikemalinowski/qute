@@ -1,6 +1,8 @@
+# !THIS REPO IS NO LONGER MAINTAINED!
+For an up to date and maintained Qt utility module please see: https://github.com/mikemalinowski/qtility
 
 
-#Overview
+# Overview
 
 Qute is a wrapped extension of Marcus Ottosson's Qt.py. The emphasis is on
 utilising the convience of Qt.py (allowing for use of PyQt, PySide and 
@@ -8,7 +10,7 @@ PySide2 seamlessly) whilst also exposing a set of common pieces of functionality
 we tend to replicate and utilise in many places.
 
 
-#Key Features
+# Key Features
 
 ## General Usage
 
